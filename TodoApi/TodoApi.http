@@ -1,0 +1,35 @@
+﻿@TodoApi_HostAddress = https://localhost:7022
+
+### Create todo
+POST {{TodoApi_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+  "name": "Learn Minimal API",
+  "isComplete": false
+}
+
+### Get all todos
+GET {{TodoApi_HostAddress}}/todoitems
+
+### Get todo by id
+GET {{TodoApi_HostAddress}}/todoitems/1
+
+### Update todo by id
+PUT {{TodoApi_HostAddress}}/todoitems/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Learn Minimal API - Updated",
+  "isComplete": true
+}
+
+### Verify updated todo
+GET {{TodoApi_HostAddress}}/todoitems/1
+
+### Delete todo by id
+DELETE {{TodoApi_HostAddress}}/todoitems/1
+###
+GET {{TodoApi_HostAddress}}/todoitems/1
+
